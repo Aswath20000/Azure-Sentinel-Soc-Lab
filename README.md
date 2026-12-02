@@ -250,4 +250,4 @@ Each Sentinel alert triggers a successful Logic App execution.
 ## Outcome
 - Automated detection and containment of brute-force attacks  
 - Network-level blocking with no manual SOC intervention  
-- 
+
